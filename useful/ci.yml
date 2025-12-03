@@ -1,0 +1,41 @@
+
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_DB: apexlend
+          POSTGRES_USER: apex
+          POSTGRES_PASSWORD: apexpass
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install backend deps
+        run: |
+          pip install -r services/backend_api/requirements.txt
+      - name: Lint Python
+        run: |
+          pip install flake8
+          flake8 services || true
+      - name: Run backend tests
+        run: |
+          echo "No tests defined yet"

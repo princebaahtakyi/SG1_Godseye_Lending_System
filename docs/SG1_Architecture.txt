@@ -1,0 +1,1 @@
+See architecture diagrams generated previously. This repo is SG1 - Godseye Lending System.

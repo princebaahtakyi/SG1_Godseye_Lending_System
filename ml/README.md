@@ -1,0 +1,1 @@
+Place your trained model as model.pkl in this folder. Use predict.py to run inference.

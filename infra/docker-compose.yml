@@ -1,0 +1,68 @@
+version: "3.8"
+
+services:
+
+  postgres:
+    image: postgres:15
+    container_name: sg1-postgres
+    environment:
+      POSTGRES_DB: sg1db
+      POSTGRES_USER: sg1
+      POSTGRES_PASSWORD: sg1pass
+      TZ: Africa/Accra               # << Timezone added
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5433:5432"
+
+  redis:
+    image: redis:7
+    container_name: sg1-redis
+    environment:
+      TZ: Africa/Accra               # << Timezone added
+
+  api:
+    build:
+      context: ../api
+    container_name: sg1-api
+    volumes:
+      - ../api:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+    environment:
+      DATABASE_HOST: postgres
+      TZ: Africa/Accra               # << Timezone added
+
+  ui:
+    build:
+      context: ../ui
+    container_name: sg1-ui
+    volumes:
+      - ../ui:/app
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    environment:
+      API_BASE: "http://sg1-api:8000"   # << FIXED correct hostname
+      TZ: Africa/Accra                  # << Timezone added
+
+  admin:
+    build:
+      context: ../admin
+    container_name: sg1-admin
+    working_dir: /app
+    volumes:
+      - ../admin:/app
+    ports:
+      - "8001:8001"
+    depends_on:
+      - postgres
+    environment:
+      DATABASE_HOST: postgres
+      TZ: Africa/Accra               # << Timezone added
+
+volumes:
+  pgdata:

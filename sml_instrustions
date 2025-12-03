@@ -1,0 +1,169 @@
+
+
+steps
+
+1. open vs code
+2. select your project
+3.start docker services(cd ~/SG1_Godseye_Lending_System/infra,  docker-compose up --build -d )
+# live logs. if somehing fails
+docker compose logs -f api
+docker compose logs -f admin
+docker compose logs -f ui
+4.# run commands against the admin / django container
+docker compose exec admin python manage.py migrate
+docker compose exec admin python manage.py createsuperuser
+5. 6 — Verify endpoints in the browser
+
+Open these:
+	•	Django admin / API that lives in admin (gunicorn): http://localhost:8001
+	•	FastAPI service (api): http://localhost:8000 → docs at http://localhost:8000/docs
+	•	Streamlit UI: http://localhost:8501
+
+— Interact & test
+	•	Create a borrower via Streamlit or POST /borrowers/ (use the UI forms).
+	•	Create a loan via Streamlit or POST /loans/.
+	•	Create a payment and check GET /payments/, GET /loans/{id}/installments/.
+
+If Streamlit shows API errors, check api and admin logs right away.
+
+8 — Useful container commands
+
+# exec into a container shell
+docker compose exec api sh      # or bash if available
+docker compose exec admin sh
+
+# run psql on postgres container
+docker compose exec postgres psql -U sg1 -d sg1db
+
+# stop everything
+docker compose down
+
+
+Quick troubleshooting checklist (if UI shows blank / errors)
+	•	docker compose ps → are all services Up?
+	•	docker compose logs -f ui → any Streamlit tracebacks?
+	•	docker compose logs -f api → check for 404/500 or missing package errors.
+	•	Confirm API_BASE in ui/.streamlit/secrets.toml (or app.py) points at http://sg1-api:8000 inside Docker or http://localhost:8000 if running locally.
+	•	If you changed DB, run migrations (admin container).
+
+⸻
+
+10 — Workflow tips
+	•	Edit code in VS Code; changes to Python code inside containers often require a container restart (or use volume mounts so changes reflect immediately). If you edited files on host and they’re mounted, usually no restart required for Streamlit (it hot-reloads), but Gunicorn/Django may need a restart. To restart a service:
+
+
+docker compose restart api
+docker compose restart admin
+docker compose restart ui
+
+
+python3 print_tree.py
+
+
+For better performance, install the Watchdog module:
+
+cd /Users/curlybees/SG1_Godseye_Lending_System/infra
+cd /Users/curlybees/SG1_Godseye_Lending_System/ui
+
+
+docker-compose exec admin python manage.py createsuperuser
+
+ URL: http://0.0.0.0:8501
+
+
+
+ http://localhost:8001/admin/
+
+
+ Django Admin running (8001)
+	•	✅ FastAPI running (8000)
+	•	✅ Streamlit running (8501)
+	•	✅ Postgres + Redis containers running
+
+
+    	•	API running on localhost:8005
+	•	Admin running on localhost:8001
+	•	Streamlit UI running on localhost:8501
+	•	Postgres running on 5433
+	•	Redis running
+
+Everything is talking t
+
+Email address: baahtakyi2@gmail.com
+
+cd ~/SG1_Godseye_Lending_System/infra
+docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py migrate
+
+
+
+docker-compose down
+
+
+docker volume rm infra_pgdata
+
+docker-compose up -d
+
+steo by step appraoch
+
+steos
+1. cd ~/SG1_Godseye_Lending_System/infra
+cd /Users/curlybees/SG1_Godseye_Lending_System/infra
+2. pwd
+3. docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py makemigrations
+4
+
+
+whenever i do update,
+
+docker-compose down
+docker-compose up --build -d
+
+docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py migrate
+
+
+
+
+
+chmod +x sg1_start.sh
+chmod +x sg1_stop.sh
+./sg1_start.sh
+
+
+
+simple
+cd infra
+docker compose up --build
+docker ps.  
+
+sg1-api
+sg1-ui
+sg1-admin
+sg1-postgres
+sg1-redis
+docker compose down
+
+
+cd infra
+docker compose up --build
+
+
+🔵 Streamlit UI
+http://localhost:8501
+
+🟢 FastAPI Docs
+http://localhost:8000/docs
+
+🟣 Django Admin
+http://localhost:8001
+
+password
+
+
+
+
+ URL: http://0.0.0.0:8501
+
+ http://localhost:8001/admin/

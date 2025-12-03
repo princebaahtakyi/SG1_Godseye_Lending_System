@@ -1,0 +1,1 @@
+ERD: borrower, loan, payment. See ApexLend_ERD.pdf for original reference.

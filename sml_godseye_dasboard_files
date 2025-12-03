@@ -1,0 +1,74 @@
+cd "/Users/curlybees/Library/CloudStorage/GoogleDrive-baahtakyi2@gmail.com/My Drive/SML_Redeye_dashboard/sml_godseye_dashboard"
+source venv/bin/activate
+streamlit run main_app.py
+
+streamlit run gf.py
+
+
+
+
+python3 print_tree.py
+
+
+For better performance, install the Watchdog module:
+
+cd /Users/curlybees/SG1_Godseye_Lending_System/infra
+cd /Users/curlybees/SG1_Godseye_Lending_System/ui
+
+
+docker-compose exec admin python manage.py createsuperuser
+
+ URL: http://0.0.0.0:8501
+
+
+
+ http://localhost:8001/admin/
+
+
+ Django Admin running (8001)
+	•	✅ FastAPI running (8000)
+	•	✅ Streamlit running (8501)
+	•	✅ Postgres + Redis containers running
+
+
+    	•	API running on localhost:8005
+	•	Admin running on localhost:8001
+	•	Streamlit UI running on localhost:8501
+	•	Postgres running on 5433
+	•	Redis running
+
+Everything is talking t
+
+Email address: baahtakyi2@gmail.com
+
+cd ~/SG1_Godseye_Lending_System/infra
+docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py migrate
+
+
+
+docker-compose down
+
+
+docker volume rm infra_pgdata
+
+docker-compose up -d
+
+steo by step appraoch
+
+steos
+1. cd ~/SG1_Godseye_Lending_System/infra
+cd /Users/curlybees/SG1_Godseye_Lending_System/infra
+2. pwd
+3. docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py makemigrations
+4
+
+
+whenever i do update,
+
+docker-compose down
+docker-compose up --build -d
+
+docker-compose exec admin python manage.py makemigrations
+docker-compose exec admin python manage.py migrate

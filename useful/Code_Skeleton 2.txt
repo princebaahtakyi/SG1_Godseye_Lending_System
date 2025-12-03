@@ -1,0 +1,22 @@
+
+ApexLend SML Code Skeleton
+
+/services
+    /frontend_streamlit
+        app.py
+        pages/
+    /backend_api
+        main.py
+        routers/
+        models/
+    /django_admin
+        manage.py
+        core/
+        cleaning/
+    /ml_service
+        model.pkl
+        predict.py
+
+/infra
+    docker-compose.yml
+    nginx.conf

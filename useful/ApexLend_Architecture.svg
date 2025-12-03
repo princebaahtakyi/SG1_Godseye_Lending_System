@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="900" height="700" preserveAspectRatio="xMinYMin meet" viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="900" height="700"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-700)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="360" y="640" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="368" y="676" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,1352) scale(1,-1)">USERS</text>
+			<rect x="320" y="540" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="328" y="576" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,1152) scale(1,-1)">Frontend UI
+(Streamlit)</text>
+			<rect x="300" y="440" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="308" y="476" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,952) scale(1,-1)">Backend Core
+(FastAPI)</text>
+			<rect x="120" y="320" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="128" y="356" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,712) scale(1,-1)">Analytics
+(KPIs)</text>
+			<rect x="520" y="320" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="528" y="356" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,712) scale(1,-1)">AI / ML
+(Scoring)</text>
+			<rect x="100" y="180" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="108" y="216" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,432) scale(1,-1)">Django Admin
+(Master Cleaning)</text>
+			<rect x="320" y="120" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="328" y="156" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,312) scale(1,-1)">Postgres
+(Database)</text>
+			<rect x="520" y="120" width="260" height="60" style="stroke: rgb(0%,20%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,100%); fill-rule: evenodd;"/>
+			<text x="528" y="156" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,10%,22%); stroke:none;" transform="translate(0,312) scale(1,-1)">Celery
+(Worker)</text>
+			<path d="M 440,640 L 440,600 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 440,540 L 440,500 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 440,440 L 260,380 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 560,440 L 700,380 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 260,300 L 260,240 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 560,300 L 560,240 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 440,180 L 440,140 Z" style="stroke: rgb(0%,13%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+		</g>
+	</g>
+</svg>

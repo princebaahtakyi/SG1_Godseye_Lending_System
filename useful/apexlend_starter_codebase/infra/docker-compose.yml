@@ -1,0 +1,35 @@
+
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: apexlend
+      POSTGRES_USER: apex
+      POSTGRES_PASSWORD: apexpass
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  redis:
+    image: redis:7
+  django:
+    build: ../services/django_admin
+    ports:
+      - '8001:8001'
+    volumes:
+      - ../services/django_admin/:/app
+  backend_api:
+    build: ../services/backend_api
+    ports:
+      - '8000:8000'
+    volumes:
+      - ../services/backend_api/:/app
+  frontend:
+    build: ../services/frontend_streamlit
+    ports:
+      - '8501:8501'
+    volumes:
+      - ../services/frontend_streamlit/:/app
+  worker:
+    build: ../services/worker
+volumes:
+  pgdata:
